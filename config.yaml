@@ -1,0 +1,9 @@
+paths:
+  raw_data: data/raw
+  database: data/processed/copilot.duckdb
+duckdb:
+  memory_limit: 4GB
+llm:
+  provider: gemini
+  model: CHANGE_ME   # set in Phase 6, never hardcode in code
+seed: 42

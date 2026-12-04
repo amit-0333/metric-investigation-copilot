@@ -1,0 +1,6 @@
+pandas
+duckdb
+pyyaml
+pytest
+streamlit
+python-dotenv
