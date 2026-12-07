@@ -7,3 +7,9 @@ llm:
   provider: gemini
   model: CHANGE_ME   # set in Phase 6, never hardcode in code
 seed: 42
+
+detection:
+  weeks_back: 4
+  history_days: 56
+  z_threshold: 3.0
+  min_pct_change: 0.05
