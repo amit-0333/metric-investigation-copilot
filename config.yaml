@@ -1,11 +1,14 @@
 paths:
   raw_data: data/raw
   database: data/processed/copilot.duckdb
+
 duckdb:
   memory_limit: 4GB
+
 llm:
   provider: gemini
-  model: CHANGE_ME   # set in Phase 6, never hardcode in code
+  model: CHANGE_ME
+
 seed: 42
 
 detection:
@@ -13,3 +16,29 @@ detection:
   history_days: 56
   z_threshold: 3.0
   min_pct_change: 0.05
+
+known_events:
+  - {name: "Valentine's Day", start: "2024-02-14", end: "2024-02-14"}
+  - {name: "Valentine's Day", start: "2025-02-14", end: "2025-02-14"}
+  - {name: "Easter", start: "2024-03-31", end: "2024-03-31"}
+  - {name: "Easter", start: "2025-04-20", end: "2025-04-20"}
+  - {name: "Mother's Day Eve", start: "2024-05-11", end: "2024-05-11"}
+  - {name: "Mother's Day Eve", start: "2025-05-10", end: "2025-05-10"}
+  - {name: "Memorial Day", start: "2024-05-27", end: "2024-05-27"}
+  - {name: "Memorial Day", start: "2025-05-26", end: "2025-05-26"}
+  - {name: "Father's Day", start: "2024-06-16", end: "2024-06-16"}
+  - {name: "Father's Day", start: "2025-06-15", end: "2025-06-15"}
+  - {name: "Back to school", start: "2024-08-01", end: "2024-08-28"}
+  - {name: "Back to school", start: "2025-08-01", end: "2025-08-28"}
+  - {name: "Thanksgiving", start: "2024-11-28", end: "2024-11-28"}
+  - {name: "Thanksgiving", start: "2025-11-27", end: "2025-11-27"}
+  - {name: "Black Friday", start: "2024-11-29", end: "2024-11-29"}
+  - {name: "Black Friday", start: "2025-11-28", end: "2025-11-28"}
+  - {name: "Cyber Monday", start: "2024-12-02", end: "2024-12-02"}
+  - {name: "Cyber Monday", start: "2025-12-01", end: "2025-12-01"}
+  - {name: "Super Saturday", start: "2024-12-21", end: "2024-12-21"}
+  - {name: "Super Saturday", start: "2025-12-20", end: "2025-12-20"}
+  - {name: "Christmas Eve", start: "2024-12-24", end: "2024-12-24"}
+  - {name: "Christmas Eve", start: "2025-12-24", end: "2025-12-24"}
+  - {name: "Post Christmas", start: "2024-12-26", end: "2024-12-26"}
+  - {name: "Post Christmas", start: "2025-12-26", end: "2025-12-26"}

@@ -51,3 +51,26 @@ def detect_changes(daily, weeks_back=4, z_threshold=3.0, min_pct_change=0.05, hi
 
     data = data.reset_index()
     return data
+
+def load_known_events():
+    ## read the known events list from config.yaml
+    config = yaml.safe_load(open("config.yaml"))
+    return config["known_events"]
+
+
+def apply_known_events(result, known_events):
+    ## result is the table from detect_changes
+    result = result.copy()
+    result["known_event"] = None
+
+    ## write the event name on every day inside an event
+    for event in known_events:
+        start = pd.to_datetime(event["start"])
+        end = pd.to_datetime(event["end"])
+        in_event = (result["sale_date"] >= start) & (result["sale_date"] <= end)
+        result.loc[in_event, "known_event"] = event["name"]
+
+    ## keep the old flag, and make a new flag without known event days
+    result["flagged_raw"] = result["flagged"]
+    result["flagged"] = result["flagged_raw"] & result["known_event"].isna()
+    return result
