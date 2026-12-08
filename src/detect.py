@@ -1,3 +1,4 @@
+import numpy as np
 import pandas as pd
 import yaml
 
@@ -8,7 +9,16 @@ def load_settings():
     return config["detection"]
 
 
-def detect_changes(daily, weeks_back=4, z_threshold=3.0, min_pct_change=0.05, history_days=56):
+def robust_std(values):
+    ## normal variation measured with the median, so a few big swings do not inflate it
+    values = values[~np.isnan(values)]
+    if len(values) < 20:
+        return float("nan")
+    middle = np.median(values)
+    return 1.4826 * np.median(np.abs(values - middle))
+
+
+def detect_changes(daily, weeks_back=4, z_threshold=3.0, min_pct_change=0.05, history_days=56, ignore_days=None, drift_days=7):
     ## daily is a table with two columns: sale_date and value
     data = daily[["sale_date", "value"]].copy()
     data["sale_date"] = pd.to_datetime(data["sale_date"])
@@ -28,21 +38,37 @@ def detect_changes(daily, weeks_back=4, z_threshold=3.0, min_pct_change=0.05, hi
     ## percent change compared to the baseline
     data["pct_change"] = data["value"] / data["baseline"] - 1
 
-    ## normal variation = how much pct_change usually moves (past days only)
-    past_changes = data["pct_change"].shift(1)
-    data["normal_std"] = past_changes.rolling(history_days, min_periods=28).std()
+    ## leave known event days out when measuring drift and normal variation
+    changes_clean = data["pct_change"].copy()
+    if ignore_days is not None:
+        for day in ignore_days:
+            if day in changes_clean.index:
+                changes_clean[day] = float("nan")
+
+    ## drift = the typical change of the previous days (a seasonal ramp keeps moving)
+    past_changes = changes_clean.shift(1)
+    data["drift"] = past_changes.rolling(drift_days, min_periods=3).median()
+    data["drift"] = data["drift"].fillna(0)
+
+    ## adjusted change = today's change minus the recent drift
+    data["adjusted_change"] = data["pct_change"] - data["drift"]
+
+    ## normal variation of the adjusted change (past days only)
+    adjusted_clean = changes_clean - data["drift"]
+    past_adjusted = adjusted_clean.shift(1)
+    data["normal_std"] = past_adjusted.rolling(history_days, min_periods=20).apply(robust_std, raw=True)
     data["normal_std"] = data["normal_std"].replace(0, float("nan"))
 
-    ## z score = how many "normal moves" away from the baseline
-    data["z_score"] = data["pct_change"] / data["normal_std"]
+    ## z score = how many "normal moves" away from the expected change
+    data["z_score"] = data["adjusted_change"] / data["normal_std"]
 
     ## expected range for the day
-    data["expected_low"] = data["baseline"] * (1 - z_threshold * data["normal_std"])
-    data["expected_high"] = data["baseline"] * (1 + z_threshold * data["normal_std"])
+    data["expected_low"] = data["baseline"] * (1 + data["drift"] - z_threshold * data["normal_std"])
+    data["expected_high"] = data["baseline"] * (1 + data["drift"] + z_threshold * data["normal_std"])
 
     ## flag only if the change is big in both ways
     big_z = data["z_score"].abs() >= z_threshold
-    big_pct = data["pct_change"].abs() >= min_pct_change
+    big_pct = data["adjusted_change"].abs() >= min_pct_change
     data["flagged"] = big_z & big_pct
 
     ## direction of the change
@@ -51,6 +77,7 @@ def detect_changes(daily, weeks_back=4, z_threshold=3.0, min_pct_change=0.05, hi
 
     data = data.reset_index()
     return data
+
 
 def load_known_events():
     ## read the known events list from config.yaml
@@ -74,3 +101,12 @@ def apply_known_events(result, known_events):
     result["flagged_raw"] = result["flagged"]
     result["flagged"] = result["flagged_raw"] & result["known_event"].isna()
     return result
+
+
+def get_event_days(known_events):
+    ## list of all days that fall inside a known event
+    days = []
+    for event in known_events:
+        for day in pd.date_range(event["start"], event["end"]):
+            days.append(day)
+    return days

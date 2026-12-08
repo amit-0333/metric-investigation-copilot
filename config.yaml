@@ -42,3 +42,19 @@ known_events:
   - {name: "Christmas Eve", start: "2025-12-24", end: "2025-12-24"}
   - {name: "Post Christmas", start: "2024-12-26", end: "2024-12-26"}
   - {name: "Post Christmas", start: "2025-12-26", end: "2025-12-26"}
+  - {name: "New Year's Day", start: "2024-01-01", end: "2024-01-01"}
+  - {name: "New Year's Day", start: "2025-01-01", end: "2025-01-01"}
+  - {name: "Christmas Day", start: "2024-12-25", end: "2024-12-25"}
+  - {name: "Christmas Day", start: "2025-12-25", end: "2025-12-25"}
+  - {name: "Mother's Day", start: "2024-05-12", end: "2024-05-12"}
+  - {name: "Mother's Day", start: "2025-05-11", end: "2025-05-11"}
+  - {name: "Father's Day Eve", start: "2024-06-15", end: "2024-06-15"}
+  - {name: "Father's Day Eve", start: "2025-06-14", end: "2025-06-14"}
+  - {name: "Independence Day", start: "2024-07-04", end: "2024-07-04"}
+  - {name: "Independence Day", start: "2025-07-04", end: "2025-07-04"}
+  - {name: "Black Friday weekend", start: "2024-11-30", end: "2024-12-01"}
+  - {name: "Black Friday weekend", start: "2025-11-29", end: "2025-11-30"}
+  - {name: "Christmas shopping peak", start: "2024-12-15", end: "2024-12-23"}
+  - {name: "Christmas shopping peak", start: "2025-12-15", end: "2025-12-23"}
+  - {name: "New Year week", start: "2024-12-27", end: "2025-01-04"}
+  - {name: "New Year week", start: "2025-12-27", end: "2025-12-31"}

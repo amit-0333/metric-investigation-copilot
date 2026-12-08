@@ -1,0 +1,159 @@
+{
+  "metric": "revenue",
+  "date": "2025-03-12",
+  "observed": 33039.94,
+  "baseline": 49962.315,
+  "expected_low": 35012.159,
+  "expected_high": 72655.93,
+  "pct_change": -0.339,
+  "z_score": -3.314,
+  "direction": "down",
+  "known_event": null,
+  "flagged": true,
+  "classification": "business_change",
+  "failed_checks": [],
+  "orders_vs_revenue_per_order": {
+    "revenue_change": -16922.37,
+    "orders_today": 415.0,
+    "orders_baseline": 618.0,
+    "orders_effect": -16411.57,
+    "revenue_per_order_effect": -510.81,
+    "main_driver": "orders"
+  },
+  "segments": {
+    "region": [
+      {
+        "segment": "West",
+        "value": 10297.92,
+        "baseline": 16184.33,
+        "change": -5886.41,
+        "change_share": 0.333,
+        "is_driver": false
+      },
+      {
+        "segment": "South",
+        "value": 11942.2,
+        "baseline": 16675.01,
+        "change": -4732.81,
+        "change_share": 0.268,
+        "is_driver": false
+      },
+      {
+        "segment": "Midwest",
+        "value": 6390.46,
+        "baseline": 10648.575,
+        "change": -4258.115,
+        "change_share": 0.241,
+        "is_driver": false
+      }
+    ],
+    "store_id": [
+      {
+        "segment": "Store 28",
+        "value": 1515.7,
+        "baseline": 3270.095,
+        "change": -1754.395,
+        "change_share": 0.098,
+        "is_driver": false
+      },
+      {
+        "segment": "Store 15",
+        "value": 833.5,
+        "baseline": 2400.045,
+        "change": -1566.545,
+        "change_share": 0.088,
+        "is_driver": false
+      },
+      {
+        "segment": "Store 05",
+        "value": 2171.33,
+        "baseline": 3639.14,
+        "change": -1467.81,
+        "change_share": 0.082,
+        "is_driver": false
+      }
+    ],
+    "category": [
+      {
+        "segment": "Apparel",
+        "value": 11322.76,
+        "baseline": 19110.605,
+        "change": -7787.845,
+        "change_share": 0.454,
+        "is_driver": false
+      },
+      {
+        "segment": "Footwear",
+        "value": 11426.1,
+        "baseline": 15273.6,
+        "change": -3847.5,
+        "change_share": 0.224,
+        "is_driver": false
+      },
+      {
+        "segment": "Electronics",
+        "value": 3480.45,
+        "baseline": 6091.95,
+        "change": -2611.5,
+        "change_share": 0.152,
+        "is_driver": false
+      }
+    ],
+    "payment_method": [
+      {
+        "segment": "Card",
+        "value": 24778.26,
+        "baseline": 35496.48,
+        "change": -10718.22,
+        "change_share": 0.599,
+        "is_driver": false
+      },
+      {
+        "segment": "Cash",
+        "value": 7026.93,
+        "baseline": 12961.78,
+        "change": -5934.85,
+        "change_share": 0.332,
+        "is_driver": false
+      },
+      {
+        "segment": "Other",
+        "value": 1234.75,
+        "baseline": 2476.45,
+        "change": -1241.7,
+        "change_share": 0.069,
+        "is_driver": false
+      }
+    ],
+    "device_name": [
+      {
+        "segment": "iPad POS",
+        "value": 0.0,
+        "baseline": 17545.155,
+        "change": -17545.155,
+        "change_share": 0.953,
+        "is_driver": true
+      },
+      {
+        "segment": "Register 2",
+        "value": 16174.76,
+        "baseline": 16996.68,
+        "change": -821.92,
+        "change_share": 0.045,
+        "is_driver": false
+      },
+      {
+        "segment": "Register 1",
+        "value": 16865.18,
+        "baseline": 16899.61,
+        "change": -34.43,
+        "change_share": 0.002,
+        "is_driver": false
+      }
+    ]
+  },
+  "drivers": [
+    "device_name = iPad POS"
+  ],
+  "confidence": "medium"
+}
