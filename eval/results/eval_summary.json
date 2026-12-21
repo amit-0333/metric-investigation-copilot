@@ -1,0 +1,19 @@
+{
+  "seeds": [
+    21,
+    22,
+    23,
+    24,
+    25
+  ],
+  "incidents": 100,
+  "detected": 98,
+  "naive_detected": 61,
+  "root_cause_found": 97,
+  "kind_correct": 98,
+  "clean_days": 500,
+  "ours_false_alarms": 12,
+  "naive_false_alarms": 105,
+  "median_delay_days": 0.0,
+  "avg_seconds": 0.52
+}

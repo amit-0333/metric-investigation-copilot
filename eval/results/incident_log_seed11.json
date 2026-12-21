@@ -1,0 +1,253 @@
+[
+  {
+    "incident_id": "S11-01",
+    "type": "device_outage",
+    "kind": "business",
+    "days": [
+      "2024-03-16",
+      "2024-03-17",
+      "2024-03-18"
+    ],
+    "target": "iPad POS",
+    "expected_driver": "device_name = iPad POS",
+    "expected_check": null,
+    "expected_main_driver": null
+  },
+  {
+    "incident_id": "S11-02",
+    "type": "payment_label_change",
+    "kind": "data",
+    "days": [
+      "2024-04-13"
+    ],
+    "target": "Other renamed to Wallet",
+    "expected_driver": null,
+    "expected_check": "new_values",
+    "expected_main_driver": null
+  },
+  {
+    "incident_id": "S11-03",
+    "type": "duplicate_feed",
+    "kind": "data",
+    "days": [
+      "2024-05-04"
+    ],
+    "target": "20 percent of transactions",
+    "expected_driver": null,
+    "expected_check": "duplicates",
+    "expected_main_driver": null
+  },
+  {
+    "incident_id": "S11-04",
+    "type": "missing_store_feed",
+    "kind": "data",
+    "days": [
+      "2024-06-19"
+    ],
+    "target": "Store 30",
+    "expected_driver": null,
+    "expected_check": "missing_stores",
+    "expected_main_driver": null
+  },
+  {
+    "incident_id": "S11-05",
+    "type": "category_stockout",
+    "kind": "business",
+    "days": [
+      "2024-07-16"
+    ],
+    "target": "Beauty",
+    "expected_driver": "category = Beauty",
+    "expected_check": null,
+    "expected_main_driver": null
+  },
+  {
+    "incident_id": "S11-06",
+    "type": "missing_store_feed",
+    "kind": "data",
+    "days": [
+      "2024-09-11"
+    ],
+    "target": "Store 23",
+    "expected_driver": null,
+    "expected_check": "missing_stores",
+    "expected_main_driver": null
+  },
+  {
+    "incident_id": "S11-07",
+    "type": "payment_label_change",
+    "kind": "data",
+    "days": [
+      "2024-10-04"
+    ],
+    "target": "Other renamed to Wallet",
+    "expected_driver": null,
+    "expected_check": "new_values",
+    "expected_main_driver": null
+  },
+  {
+    "incident_id": "S11-08",
+    "type": "customer_id_dropped",
+    "kind": "data",
+    "days": [
+      "2024-10-26"
+    ],
+    "target": "customer_id",
+    "expected_driver": null,
+    "expected_check": "null_values",
+    "expected_main_driver": null
+  },
+  {
+    "incident_id": "S11-09",
+    "type": "discount_misconfig",
+    "kind": "business",
+    "days": [
+      "2024-11-16"
+    ],
+    "target": "all payments",
+    "expected_driver": null,
+    "expected_check": null,
+    "expected_main_driver": "revenue_per_order"
+  },
+  {
+    "incident_id": "S11-10",
+    "type": "duplicate_feed",
+    "kind": "data",
+    "days": [
+      "2024-12-10"
+    ],
+    "target": "20 percent of transactions",
+    "expected_driver": null,
+    "expected_check": "duplicates",
+    "expected_main_driver": null
+  },
+  {
+    "incident_id": "S11-11",
+    "type": "payment_outage",
+    "kind": "business",
+    "days": [
+      "2025-01-29"
+    ],
+    "target": "Cash",
+    "expected_driver": "payment_method = Cash",
+    "expected_check": null,
+    "expected_main_driver": null
+  },
+  {
+    "incident_id": "S11-12",
+    "type": "customer_id_dropped",
+    "kind": "data",
+    "days": [
+      "2025-03-13"
+    ],
+    "target": "customer_id",
+    "expected_driver": null,
+    "expected_check": "null_values",
+    "expected_main_driver": null
+  },
+  {
+    "incident_id": "S11-13",
+    "type": "region_drop",
+    "kind": "business",
+    "days": [
+      "2025-04-10",
+      "2025-04-11",
+      "2025-04-12"
+    ],
+    "target": "Midwest",
+    "expected_driver": "region = Midwest",
+    "expected_check": null,
+    "expected_main_driver": null
+  },
+  {
+    "incident_id": "S11-14",
+    "type": "payment_outage",
+    "kind": "business",
+    "days": [
+      "2025-05-04",
+      "2025-05-05"
+    ],
+    "target": "Cash",
+    "expected_driver": "payment_method = Cash",
+    "expected_check": null,
+    "expected_main_driver": null
+  },
+  {
+    "incident_id": "S11-15",
+    "type": "price_error",
+    "kind": "data",
+    "days": [
+      "2025-06-07"
+    ],
+    "target": "Bluetooth Speaker",
+    "expected_driver": null,
+    "expected_check": "price_outliers",
+    "expected_main_driver": null
+  },
+  {
+    "incident_id": "S11-16",
+    "type": "price_error",
+    "kind": "data",
+    "days": [
+      "2025-06-30"
+    ],
+    "target": "Bath Bomb Trio",
+    "expected_driver": null,
+    "expected_check": "price_outliers",
+    "expected_main_driver": null
+  },
+  {
+    "incident_id": "S11-17",
+    "type": "discount_misconfig",
+    "kind": "business",
+    "days": [
+      "2025-07-25",
+      "2025-07-26",
+      "2025-07-27"
+    ],
+    "target": "all payments",
+    "expected_driver": null,
+    "expected_check": null,
+    "expected_main_driver": "revenue_per_order"
+  },
+  {
+    "incident_id": "S11-18",
+    "type": "category_stockout",
+    "kind": "business",
+    "days": [
+      "2025-09-16",
+      "2025-09-17"
+    ],
+    "target": "Footwear",
+    "expected_driver": "category = Footwear",
+    "expected_check": null,
+    "expected_main_driver": null
+  },
+  {
+    "incident_id": "S11-19",
+    "type": "device_outage",
+    "kind": "business",
+    "days": [
+      "2025-10-27",
+      "2025-10-28"
+    ],
+    "target": "iPad POS",
+    "expected_driver": "device_name = iPad POS",
+    "expected_check": null,
+    "expected_main_driver": null
+  },
+  {
+    "incident_id": "S11-20",
+    "type": "region_drop",
+    "kind": "business",
+    "days": [
+      "2025-11-21",
+      "2025-11-22",
+      "2025-11-23"
+    ],
+    "target": "South",
+    "expected_driver": "region = South",
+    "expected_check": null,
+    "expected_main_driver": null
+  }
+]

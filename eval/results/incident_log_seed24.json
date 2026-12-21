@@ -1,0 +1,253 @@
+[
+  {
+    "incident_id": "S24-01",
+    "type": "device_outage",
+    "kind": "business",
+    "days": [
+      "2024-04-04",
+      "2024-04-05",
+      "2024-04-06"
+    ],
+    "target": "iPad POS",
+    "expected_driver": "device_name = iPad POS",
+    "expected_check": null,
+    "expected_main_driver": null
+  },
+  {
+    "incident_id": "S24-02",
+    "type": "category_stockout",
+    "kind": "business",
+    "days": [
+      "2024-05-16",
+      "2024-05-17"
+    ],
+    "target": "Electronics",
+    "expected_driver": "category = Electronics",
+    "expected_check": null,
+    "expected_main_driver": null
+  },
+  {
+    "incident_id": "S24-03",
+    "type": "region_drop",
+    "kind": "business",
+    "days": [
+      "2024-06-08"
+    ],
+    "target": "Northeast",
+    "expected_driver": "region = Northeast",
+    "expected_check": null,
+    "expected_main_driver": null
+  },
+  {
+    "incident_id": "S24-04",
+    "type": "payment_label_change",
+    "kind": "data",
+    "days": [
+      "2024-07-25"
+    ],
+    "target": "Other renamed to Wallet",
+    "expected_driver": null,
+    "expected_check": "new_values",
+    "expected_main_driver": null
+  },
+  {
+    "incident_id": "S24-05",
+    "type": "device_outage",
+    "kind": "business",
+    "days": [
+      "2024-09-19"
+    ],
+    "target": "iPad POS",
+    "expected_driver": "device_name = iPad POS",
+    "expected_check": null,
+    "expected_main_driver": null
+  },
+  {
+    "incident_id": "S24-06",
+    "type": "duplicate_feed",
+    "kind": "data",
+    "days": [
+      "2024-10-18"
+    ],
+    "target": "20 percent of transactions",
+    "expected_driver": null,
+    "expected_check": "duplicates",
+    "expected_main_driver": null
+  },
+  {
+    "incident_id": "S24-07",
+    "type": "discount_misconfig",
+    "kind": "business",
+    "days": [
+      "2024-11-16",
+      "2024-11-17",
+      "2024-11-18"
+    ],
+    "target": "all payments",
+    "expected_driver": null,
+    "expected_check": null,
+    "expected_main_driver": "revenue_per_order"
+  },
+  {
+    "incident_id": "S24-08",
+    "type": "payment_label_change",
+    "kind": "data",
+    "days": [
+      "2024-12-14"
+    ],
+    "target": "Other renamed to Wallet",
+    "expected_driver": null,
+    "expected_check": "new_values",
+    "expected_main_driver": null
+  },
+  {
+    "incident_id": "S24-09",
+    "type": "customer_id_dropped",
+    "kind": "data",
+    "days": [
+      "2025-01-08"
+    ],
+    "target": "customer_id",
+    "expected_driver": null,
+    "expected_check": "null_values",
+    "expected_main_driver": null
+  },
+  {
+    "incident_id": "S24-10",
+    "type": "discount_misconfig",
+    "kind": "business",
+    "days": [
+      "2025-01-29",
+      "2025-01-30",
+      "2025-01-31"
+    ],
+    "target": "all payments",
+    "expected_driver": null,
+    "expected_check": null,
+    "expected_main_driver": "revenue_per_order"
+  },
+  {
+    "incident_id": "S24-11",
+    "type": "price_error",
+    "kind": "data",
+    "days": [
+      "2025-03-11"
+    ],
+    "target": "Phone Charging Cable",
+    "expected_driver": null,
+    "expected_check": "price_outliers",
+    "expected_main_driver": null
+  },
+  {
+    "incident_id": "S24-12",
+    "type": "payment_outage",
+    "kind": "business",
+    "days": [
+      "2025-04-05"
+    ],
+    "target": "Cash",
+    "expected_driver": "payment_method = Cash",
+    "expected_check": null,
+    "expected_main_driver": null
+  },
+  {
+    "incident_id": "S24-13",
+    "type": "missing_store_feed",
+    "kind": "data",
+    "days": [
+      "2025-05-04"
+    ],
+    "target": "Store 09",
+    "expected_driver": null,
+    "expected_check": "missing_stores",
+    "expected_main_driver": null
+  },
+  {
+    "incident_id": "S24-14",
+    "type": "price_error",
+    "kind": "data",
+    "days": [
+      "2025-05-29"
+    ],
+    "target": "Summer Linen Dress",
+    "expected_driver": null,
+    "expected_check": "price_outliers",
+    "expected_main_driver": null
+  },
+  {
+    "incident_id": "S24-15",
+    "type": "category_stockout",
+    "kind": "business",
+    "days": [
+      "2025-06-24",
+      "2025-06-25"
+    ],
+    "target": "Electronics",
+    "expected_driver": "category = Electronics",
+    "expected_check": null,
+    "expected_main_driver": null
+  },
+  {
+    "incident_id": "S24-16",
+    "type": "duplicate_feed",
+    "kind": "data",
+    "days": [
+      "2025-07-17"
+    ],
+    "target": "20 percent of transactions",
+    "expected_driver": null,
+    "expected_check": "duplicates",
+    "expected_main_driver": null
+  },
+  {
+    "incident_id": "S24-17",
+    "type": "customer_id_dropped",
+    "kind": "data",
+    "days": [
+      "2025-09-07"
+    ],
+    "target": "customer_id",
+    "expected_driver": null,
+    "expected_check": "null_values",
+    "expected_main_driver": null
+  },
+  {
+    "incident_id": "S24-18",
+    "type": "region_drop",
+    "kind": "business",
+    "days": [
+      "2025-10-10",
+      "2025-10-11"
+    ],
+    "target": "Midwest",
+    "expected_driver": "region = Midwest",
+    "expected_check": null,
+    "expected_main_driver": null
+  },
+  {
+    "incident_id": "S24-19",
+    "type": "missing_store_feed",
+    "kind": "data",
+    "days": [
+      "2025-11-01"
+    ],
+    "target": "Store 28",
+    "expected_driver": null,
+    "expected_check": "missing_stores",
+    "expected_main_driver": null
+  },
+  {
+    "incident_id": "S24-20",
+    "type": "payment_outage",
+    "kind": "business",
+    "days": [
+      "2025-12-07",
+      "2025-12-08",
+      "2025-12-09"
+    ],
+    "target": "Cash",
+    "expected_driver": "payment_method = Cash",
+    "expected_check": null,
+    "expected_main_driver": null
+  }
+]

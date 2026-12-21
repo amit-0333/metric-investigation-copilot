@@ -115,3 +115,40 @@ def split_orders_vs_aov(con, target_day, weeks_back=4):
         "revenue_per_order_effect": round(per_order_effect, 2),
         "main_driver": main_driver,
     }
+
+def scan_segments(con, metric, target_day, weeks_back, dimensions, min_share, drop_gap, small_share=None, small_gap=None):
+    ## find segments that fell much more than the total did
+    alerts = []
+    for dimension in dimensions:
+        table = decompose_by_segment(con, metric, dimension, target_day, weeks_back, top_n=1000)
+        total_value = table["value"].sum()
+        total_baseline = table["baseline"].sum()
+        if total_baseline <= 0:
+            continue
+        total_pct = total_value / total_baseline - 1
+
+        for i in range(len(table)):
+            row = table.iloc[i]
+            if row["baseline"] <= 0:
+                continue
+            ## tiny segments are too noisy, skip them
+            if row["baseline_share"] < min_share:
+                continue
+
+            ## small segments are noisier, so they need a bigger drop
+            needed_gap = drop_gap
+            if small_share is not None and small_gap is not None:
+                if row["baseline_share"] < small_share:
+                    needed_gap = small_gap
+
+            segment_pct = row["value"] / row["baseline"] - 1
+            gap = segment_pct - total_pct
+            if gap <= -needed_gap:
+                alerts.append({
+                    "dimension": dimension,
+                    "segment": str(row["segment"]),
+                    "segment_pct": round(float(segment_pct), 3),
+                    "total_pct": round(float(total_pct), 3),
+                    "gap": round(float(gap), 3),
+                })
+    return alerts

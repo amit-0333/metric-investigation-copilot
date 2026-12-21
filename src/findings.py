@@ -3,9 +3,10 @@ import pandas as pd
 from src.metrics import get_metric
 from src.detect import detect_changes, apply_known_events, get_event_days
 from src.quality_checks import run_all_checks
-from src.decompose import ADDITIVE_METRICS, decompose_by_segment, split_orders_vs_aov
+from src.decompose import ADDITIVE_METRICS, decompose_by_segment, split_orders_vs_aov, scan_segments
 
 DIMENSIONS = ["region", "store_id", "category", "payment_method", "device_name"]
+SCAN_DIMENSIONS = ["region", "category", "payment_method", "device_name"]
 
 
 def to_number(value):
@@ -20,7 +21,7 @@ def build_findings(con, metric, target_day, settings, known_events):
         raise ValueError("findings only work for: " + ", ".join(ADDITIVE_METRICS))
     target_day = str(target_day)
 
-    ## step 1: detect, using the same settings as Phase 2 and 3
+    ## step 1: detect, using the same settings as before
     daily = get_metric(con, metric)
     result = detect_changes(
         daily,
@@ -58,6 +59,17 @@ def build_findings(con, metric, target_day, settings, known_events):
     else:
         classification = "no_change"
 
+    ## step 3b: total looks normal, so scan the segments for a hidden drop
+    segment_alerts = []
+    if classification == "no_change" and not has_event:
+        segment_alerts = scan_segments(
+            con, metric, target_day, settings["weeks_back"], SCAN_DIMENSIONS,
+            settings["segment_min_share"], settings["segment_drop_gap"],
+            settings["segment_small_share"], settings["segment_small_gap"],
+        )
+        if len(segment_alerts) > 0:
+            classification = "business_change"
+
     ## step 4: find the segments behind the change (only when something happened)
     segments = {}
     drivers = []
@@ -81,6 +93,12 @@ def build_findings(con, metric, target_day, settings, known_events):
             segments[dimension] = rows_list
         if metric == "revenue":
             orders_split = split_orders_vs_aov(con, target_day, settings["weeks_back"])
+
+    ## when the alarm came from the segment scan, the alerts are the drivers
+    if len(segment_alerts) > 0:
+        drivers = []
+        for alert in segment_alerts:
+            drivers.append(alert["dimension"] + " = " + alert["segment"])
 
     ## step 5: confidence
     z_score = to_number(row["z_score"])
@@ -112,6 +130,7 @@ def build_findings(con, metric, target_day, settings, known_events):
         "classification": classification,
         "failed_checks": failed_checks,
         "orders_vs_revenue_per_order": orders_split,
+        "segment_alerts": segment_alerts,
         "segments": segments,
         "drivers": drivers,
         "confidence": confidence,

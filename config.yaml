@@ -16,6 +16,10 @@ detection:
   history_days: 56
   z_threshold: 3.0
   min_pct_change: 0.05
+  segment_min_share: 0.03
+  segment_drop_gap: 0.40
+  segment_small_share: 0.10
+  segment_small_gap: 0.65
 
 known_events:
   - {name: "Valentine's Day", start: "2024-02-14", end: "2024-02-14"}

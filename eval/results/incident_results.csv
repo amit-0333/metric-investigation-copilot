@@ -1,0 +1,101 @@
+incident_id,type,kind,start,alarm,delay_days,classification,kind_correct,cause_correct,root_cause_found,confidence,seconds,drivers,failed_checks,naive_alarm,naive_delay_days
+S21-01,discount_misconfig,business,2024-03-21,True,0.0,business_change,True,True,True,low,0.62,,,True,0.0
+S21-02,duplicate_feed,data,2024-04-13,True,0.0,data_issue,True,True,True,low,0.73,,duplicates,True,0.0
+S21-03,missing_store_feed,data,2024-05-07,True,0.0,data_issue,True,True,True,medium,0.64,region = South; region = West; store_id = Store 28; category = Footwear; payment_method = Other; device_name = Register 2; device_name = iPad POS,missing_stores,False,
+S21-04,payment_outage,business,2024-05-30,True,0.0,business_change,True,True,True,medium,0.61,payment_method = Cash,,True,0.0
+S21-05,price_error,data,2024-06-27,True,0.0,data_issue,True,True,True,medium,0.61,category = Electronics,price_outliers,True,0.0
+S21-06,region_drop,business,2024-07-27,True,0.0,business_change,True,True,True,medium,0.56,region = South,,True,0.0
+S21-07,payment_outage,business,2024-09-08,True,0.0,business_change,True,True,True,medium,0.78,payment_method = Cash,,True,0.0
+S21-08,price_error,data,2024-09-30,True,0.0,data_issue,True,True,True,medium,0.55,region = Northeast; category = Footwear; category = Beauty; device_name = iPad POS,price_outliers,False,
+S21-09,device_outage,business,2024-10-25,True,0.0,business_change,True,True,True,medium,0.65,device_name = iPad POS,,True,0.0
+S21-10,region_drop,business,2024-11-20,True,0.0,business_change,True,True,True,medium,0.79,region = West,,True,0.0
+S21-11,payment_label_change,data,2025-01-08,True,0.0,data_issue,True,True,True,low,0.45,,new_values,True,0.0
+S21-12,device_outage,business,2025-01-31,True,0.0,business_change,True,True,True,medium,0.61,device_name = iPad POS,,True,0.0
+S21-13,duplicate_feed,data,2025-03-13,True,0.0,data_issue,True,True,True,medium,0.63,region = Midwest,duplicates,True,0.0
+S21-14,missing_store_feed,data,2025-04-15,True,0.0,data_issue,True,True,True,medium,0.61,region = South; store_id = Store 17; category = Apparel; device_name = iPad POS,missing_stores,False,
+S21-15,customer_id_dropped,data,2025-05-22,True,0.0,data_issue,True,True,True,medium,0.57,region = Midwest; device_name = Register 1,null_values,False,
+S21-16,customer_id_dropped,data,2025-06-25,True,0.0,data_issue,True,True,True,medium,0.6,region = South; store_id = Store 13; category = Apparel; device_name = Register 1,null_values,False,
+S21-17,category_stockout,business,2025-07-23,True,0.0,business_change,True,True,True,medium,0.73,category = Beauty,,False,
+S21-18,category_stockout,business,2025-09-17,True,0.0,business_change,True,True,True,medium,0.71,category = Home Goods,,True,1.0
+S21-19,discount_misconfig,business,2025-10-16,True,2.0,business_change,True,True,True,low,0.71,,,True,0.0
+S21-20,payment_label_change,data,2025-11-21,True,0.0,data_issue,True,True,True,medium,0.4,category = Footwear,new_values,False,
+S22-01,discount_misconfig,business,2024-03-22,True,0.0,business_change,True,True,True,low,0.24,,,True,0.0
+S22-02,category_stockout,business,2024-04-19,True,0.0,business_change,True,True,True,medium,0.31,category = Electronics,,True,0.0
+S22-03,duplicate_feed,data,2024-05-30,True,0.0,data_issue,True,True,True,medium,0.27,payment_method = Cash,duplicates,True,0.0
+S22-04,customer_id_dropped,data,2024-06-23,True,0.0,data_issue,True,True,True,medium,0.28,payment_method = Cash,null_values,False,
+S22-05,customer_id_dropped,data,2024-07-24,True,0.0,data_issue,True,True,True,medium,0.26,region = West; store_id = Store 05; store_id = Store 15; device_name = iPad POS; device_name = Register 1,null_values,False,
+S22-06,payment_outage,business,2024-09-01,True,0.0,business_change,True,True,True,high,0.26,payment_method = Cash,,True,0.0
+S22-07,device_outage,business,2024-09-23,True,0.0,business_change,True,True,True,medium,0.34,device_name = iPad POS,,True,0.0
+S22-08,price_error,data,2024-11-20,True,0.0,data_issue,True,True,True,medium,0.39,category = Accessories,price_outliers,False,
+S22-09,discount_misconfig,business,2025-01-13,False,,no_change,False,False,False,,0.47,,,True,0.0
+S22-10,missing_store_feed,data,2025-02-06,True,0.0,data_issue,True,True,True,low,0.5,,missing_stores,True,0.0
+S22-11,price_error,data,2025-02-28,True,0.0,data_issue,True,True,True,high,0.85,category = Footwear,price_outliers,True,0.0
+S22-12,duplicate_feed,data,2025-04-07,True,0.0,data_issue,True,True,True,low,0.65,,duplicates,True,0.0
+S22-13,payment_label_change,data,2025-05-06,True,0.0,data_issue,True,True,True,medium,0.83,region = West; payment_method = Wallet; device_name = Register 1,new_values,False,
+S22-14,region_drop,business,2025-05-29,True,0.0,business_change,True,True,True,medium,0.91,region = South,,False,
+S22-15,region_drop,business,2025-06-28,True,0.0,business_change,True,True,True,medium,0.78,region = Midwest,,True,0.0
+S22-16,category_stockout,business,2025-07-24,True,0.0,business_change,True,True,True,medium,0.92,category = Accessories,,True,1.0
+S22-17,device_outage,business,2025-09-08,True,0.0,business_change,True,True,True,medium,1.0,device_name = iPad POS,,True,0.0
+S22-18,payment_label_change,data,2025-10-01,True,0.0,data_issue,True,True,True,medium,0.52,region = South; store_id = Store 05; store_id = Store 14; category = Footwear; category = Electronics; payment_method = Other; payment_method = Card; device_name = Register 1,new_values,False,
+S22-19,missing_store_feed,data,2025-10-25,True,0.0,data_issue,True,True,True,medium,0.47,region = Northeast; payment_method = Cash,missing_stores,False,
+S22-20,payment_outage,business,2025-11-18,True,0.0,business_change,True,True,True,medium,0.51,payment_method = Cash,,True,0.0
+S23-01,missing_store_feed,data,2024-03-21,True,0.0,data_issue,True,True,True,medium,0.27,store_id = Store 30; store_id = Store 18; store_id = Store 04; payment_method = Cash,missing_stores,False,
+S23-02,duplicate_feed,data,2024-04-28,True,0.0,data_issue,True,True,True,low,0.3,,duplicates,True,0.0
+S23-03,discount_misconfig,business,2024-06-04,True,0.0,business_change,True,True,True,low,0.25,,,True,0.0
+S23-04,discount_misconfig,business,2024-06-26,True,0.0,business_change,True,True,True,low,0.26,,,True,0.0
+S23-05,device_outage,business,2024-07-24,True,0.0,business_change,True,True,True,medium,0.58,device_name = iPad POS,,True,0.0
+S23-06,region_drop,business,2024-09-03,True,0.0,business_change,True,False,False,low,0.75,,,True,0.0
+S23-07,customer_id_dropped,data,2024-09-27,True,0.0,data_issue,True,True,True,medium,0.61,region = South; store_id = Store 18; category = Apparel; category = Electronics; payment_method = Cash; device_name = Register 1,null_values,False,
+S23-08,payment_label_change,data,2024-10-30,True,0.0,data_issue,True,True,True,medium,0.6,payment_method = Other,new_values,False,
+S23-09,category_stockout,business,2024-12-08,True,0.0,business_change,True,True,True,medium,0.83,category = Electronics,,False,
+S23-10,region_drop,business,2025-01-16,True,0.0,business_change,True,True,True,medium,0.87,region = Northeast,,True,0.0
+S23-11,price_error,data,2025-03-03,True,0.0,data_issue,True,True,True,medium,0.64,category = Electronics,price_outliers,True,0.0
+S23-12,payment_outage,business,2025-03-28,True,0.0,business_change,True,True,True,medium,0.82,payment_method = Cash,,True,0.0
+S23-13,duplicate_feed,data,2025-05-06,True,0.0,data_issue,True,True,True,low,0.62,,duplicates,True,0.0
+S23-14,payment_label_change,data,2025-06-02,True,0.0,data_issue,True,True,True,low,0.77,,new_values,True,0.0
+S23-15,payment_outage,business,2025-06-29,True,0.0,business_change,True,True,True,high,0.54,payment_method = Cash,,True,0.0
+S23-16,price_error,data,2025-07-24,True,0.0,data_issue,True,True,True,medium,0.61,category = Accessories; payment_method = Cash; device_name = iPad POS,price_outliers,False,
+S23-17,missing_store_feed,data,2025-09-07,True,0.0,data_issue,True,True,True,medium,0.61,region = Midwest,missing_stores,True,0.0
+S23-18,category_stockout,business,2025-10-01,True,0.0,business_change,True,True,True,medium,0.81,category = Electronics,,False,
+S23-19,device_outage,business,2025-10-25,True,0.0,business_change,True,True,True,medium,0.62,device_name = iPad POS,,True,0.0
+S23-20,customer_id_dropped,data,2025-11-26,True,0.0,data_issue,True,True,True,medium,0.49,region = Northeast; store_id = Store 18; store_id = Store 22; category = Electronics; device_name = Register 2,null_values,False,
+S24-01,device_outage,business,2024-04-04,True,0.0,business_change,True,True,True,medium,0.54,device_name = iPad POS,,True,0.0
+S24-02,category_stockout,business,2024-05-16,True,0.0,business_change,True,True,True,medium,0.71,category = Electronics,,True,1.0
+S24-03,region_drop,business,2024-06-08,True,0.0,business_change,True,True,True,medium,0.7,region = Northeast,,False,
+S24-04,payment_label_change,data,2024-07-25,True,0.0,data_issue,True,True,True,medium,0.5,region = Midwest; payment_method = Other,new_values,False,
+S24-05,device_outage,business,2024-09-19,True,0.0,business_change,True,True,True,medium,0.6,device_name = iPad POS,,True,0.0
+S24-06,duplicate_feed,data,2024-10-18,True,0.0,data_issue,True,True,True,low,0.51,,duplicates,True,0.0
+S24-07,discount_misconfig,business,2024-11-16,True,0.0,business_change,True,True,True,low,0.6,,,True,0.0
+S24-08,payment_label_change,data,2024-12-14,True,0.0,data_issue,True,True,True,medium,0.64,payment_method = Wallet,new_values,False,
+S24-09,customer_id_dropped,data,2025-01-08,True,0.0,data_issue,True,True,True,low,0.57,,null_values,True,0.0
+S24-10,discount_misconfig,business,2025-01-29,False,,no_change,False,False,False,,0.49,,,True,0.0
+S24-11,price_error,data,2025-03-11,True,0.0,data_issue,True,True,True,medium,0.59,category = Electronics; device_name = Register 2,price_outliers,True,0.0
+S24-12,payment_outage,business,2025-04-05,True,0.0,business_change,True,True,True,medium,0.94,payment_method = Cash,,True,0.0
+S24-13,missing_store_feed,data,2025-05-04,True,0.0,data_issue,True,True,True,medium,0.61,region = Midwest; category = Apparel; category = Electronics; payment_method = Cash; payment_method = Other; device_name = Register 1; device_name = Register 2,missing_stores,False,
+S24-14,price_error,data,2025-05-29,True,0.0,data_issue,True,True,True,high,0.59,category = Apparel,price_outliers,True,0.0
+S24-15,category_stockout,business,2025-06-24,True,0.0,business_change,True,True,True,medium,0.85,category = Electronics,,True,1.0
+S24-16,duplicate_feed,data,2025-07-17,True,0.0,data_issue,True,True,True,medium,0.76,region = Northeast,duplicates,False,
+S24-17,customer_id_dropped,data,2025-09-07,True,0.0,data_issue,True,True,True,low,0.58,,null_values,False,
+S24-18,region_drop,business,2025-10-10,True,0.0,business_change,True,True,True,medium,0.81,region = Midwest,,False,
+S24-19,missing_store_feed,data,2025-11-01,True,0.0,data_issue,True,True,True,medium,0.67,region = West; store_id = Store 28; store_id = Store 26; category = Electronics,missing_stores,False,
+S24-20,payment_outage,business,2025-12-07,True,0.0,business_change,True,True,True,medium,0.75,payment_method = Cash,,False,
+S25-01,discount_misconfig,business,2024-03-19,True,0.0,business_change,True,True,True,low,0.21,,,True,0.0
+S25-02,duplicate_feed,data,2024-04-11,True,0.0,data_issue,True,True,True,medium,0.22,region = Midwest,duplicates,False,
+S25-03,price_error,data,2024-05-19,True,0.0,data_issue,True,True,True,high,0.21,category = Apparel,price_outliers,True,0.0
+S25-04,category_stockout,business,2024-06-09,True,0.0,business_change,True,True,True,medium,0.19,category = Electronics,,True,0.0
+S25-05,customer_id_dropped,data,2024-07-09,True,0.0,data_issue,True,True,True,low,0.19,,null_values,False,
+S25-06,missing_store_feed,data,2024-07-30,True,0.0,data_issue,True,True,True,medium,0.23,region = Northeast; store_id = Store 11; category = Electronics; category = Footwear; payment_method = Card; device_name = Register 1; device_name = Register 2,missing_stores,False,
+S25-07,device_outage,business,2024-09-10,True,0.0,business_change,True,True,True,medium,0.21,device_name = iPad POS,,True,0.0
+S25-08,region_drop,business,2024-10-13,True,1.0,business_change,True,True,True,medium,0.27,region = Midwest,,False,
+S25-09,category_stockout,business,2024-11-25,True,0.0,business_change,True,True,True,medium,0.27,category = Accessories,,False,
+S25-10,device_outage,business,2025-01-20,True,0.0,business_change,True,True,True,medium,0.25,device_name = iPad POS,,True,0.0
+S25-11,duplicate_feed,data,2025-02-28,True,0.0,data_issue,True,True,True,medium,0.2,payment_method = Cash; device_name = Register 1,duplicates,True,0.0
+S25-12,price_error,data,2025-03-21,True,0.0,data_issue,True,True,True,medium,0.2,category = Apparel,price_outliers,True,0.0
+S25-13,customer_id_dropped,data,2025-04-29,True,0.0,data_issue,True,True,True,medium,0.19,region = West; store_id = Store 05; store_id = Store 24; category = Accessories; payment_method = Card; payment_method = Other; device_name = Register 2; device_name = iPad POS,null_values,False,
+S25-14,payment_label_change,data,2025-06-01,True,0.0,data_issue,True,True,True,medium,0.21,category = Footwear; category = Electronics; payment_method = Other,new_values,False,
+S25-15,payment_outage,business,2025-06-24,True,0.0,business_change,True,True,True,medium,0.2,payment_method = Cash,,True,0.0
+S25-16,missing_store_feed,data,2025-07-19,True,0.0,data_issue,True,True,True,medium,0.18,region = South; region = Midwest; store_id = Store 15; store_id = Store 30; category = Apparel; payment_method = Cash; device_name = Register 1; device_name = Register 2,missing_stores,False,
+S25-17,region_drop,business,2025-09-13,True,0.0,business_change,True,True,True,medium,0.24,region = Northeast,,True,0.0
+S25-18,discount_misconfig,business,2025-10-18,True,0.0,business_change,True,True,True,low,0.18,,,True,0.0
+S25-19,payment_label_change,data,2025-11-17,True,0.0,data_issue,True,True,True,medium,0.18,region = West; region = Midwest; category = Accessories; payment_method = Wallet; device_name = Register 1,new_values,False,
+S25-20,payment_outage,business,2025-12-12,True,0.0,business_change,True,True,True,medium,0.18,payment_method = Cash,,True,0.0

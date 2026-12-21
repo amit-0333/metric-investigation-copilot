@@ -1,6 +1,7 @@
 import duckdb
 import pytest
-from src.decompose import decompose_by_segment, split_orders_vs_aov
+from src.decompose import decompose_by_segment, split_orders_vs_aov, scan_segments
+
 
 TARGET = "2024-02-05"
 BASELINE_DAYS = ["2024-01-08", "2024-01-15", "2024-01-22", "2024-01-29"]
@@ -67,3 +68,15 @@ def test_bad_group_column_raises_error():
     con = make_db()
     with pytest.raises(ValueError):
         decompose_by_segment(con, "revenue", "customer_id", TARGET)
+
+def test_scan_finds_collapsed_segment():
+    con = make_db()
+    alerts = scan_segments(con, "revenue", TARGET, 4, ["store_id"], 0.03, 0.30)
+    assert len(alerts) == 1
+    assert alerts[0]["segment"] == "Store A"
+
+
+def test_scan_ignores_normal_day():
+    con = make_db()
+    alerts = scan_segments(con, "revenue", "2024-01-29", 4, ["store_id"], 0.03, 0.30)
+    assert alerts == []
