@@ -1,0 +1,8 @@
+{
+  "incidents": 10,
+  "llm_memos": 10,
+  "llm_faithful": 9,
+  "template_faithful": 10,
+  "tampered": 10,
+  "tamper_caught": 10
+}

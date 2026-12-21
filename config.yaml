@@ -6,8 +6,10 @@ duckdb:
   memory_limit: 4GB
 
 llm:
-  provider: gemini
-  model: CHANGE_ME
+  provider: groq
+  model: openai/gpt-oss-20b
+  seconds_between_calls: 6
+  max_retries: 3
 
 seed: 42
 
