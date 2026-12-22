@@ -1,0 +1,245 @@
+[
+  {
+    "incident_id": "S31-01",
+    "type": "payment_outage",
+    "kind": "business",
+    "days": [
+      "2024-03-30"
+    ],
+    "target": "Cash",
+    "expected_driver": "payment_method = Cash",
+    "expected_check": null,
+    "expected_main_driver": null
+  },
+  {
+    "incident_id": "S31-02",
+    "type": "discount_misconfig",
+    "kind": "business",
+    "days": [
+      "2024-04-22"
+    ],
+    "target": "all payments",
+    "expected_driver": null,
+    "expected_check": null,
+    "expected_main_driver": "revenue_per_order"
+  },
+  {
+    "incident_id": "S31-03",
+    "type": "payment_label_change",
+    "kind": "data",
+    "days": [
+      "2024-06-04"
+    ],
+    "target": "Other renamed to Wallet",
+    "expected_driver": null,
+    "expected_check": "new_values",
+    "expected_main_driver": null
+  },
+  {
+    "incident_id": "S31-04",
+    "type": "duplicate_feed",
+    "kind": "data",
+    "days": [
+      "2024-06-29"
+    ],
+    "target": "20 percent of transactions",
+    "expected_driver": null,
+    "expected_check": "duplicates",
+    "expected_main_driver": null
+  },
+  {
+    "incident_id": "S31-05",
+    "type": "device_outage",
+    "kind": "business",
+    "days": [
+      "2024-07-30"
+    ],
+    "target": "iPad POS",
+    "expected_driver": "device_name = iPad POS",
+    "expected_check": null,
+    "expected_main_driver": null
+  },
+  {
+    "incident_id": "S31-06",
+    "type": "missing_store_feed",
+    "kind": "data",
+    "days": [
+      "2024-09-20"
+    ],
+    "target": "Store 28",
+    "expected_driver": null,
+    "expected_check": "missing_stores",
+    "expected_main_driver": null
+  },
+  {
+    "incident_id": "S31-07",
+    "type": "payment_label_change",
+    "kind": "data",
+    "days": [
+      "2024-10-11"
+    ],
+    "target": "Other renamed to Wallet",
+    "expected_driver": null,
+    "expected_check": "new_values",
+    "expected_main_driver": null
+  },
+  {
+    "incident_id": "S31-08",
+    "type": "customer_id_dropped",
+    "kind": "data",
+    "days": [
+      "2024-11-08"
+    ],
+    "target": "customer_id",
+    "expected_driver": null,
+    "expected_check": "null_values",
+    "expected_main_driver": null
+  },
+  {
+    "incident_id": "S31-09",
+    "type": "device_outage",
+    "kind": "business",
+    "days": [
+      "2024-12-10"
+    ],
+    "target": "iPad POS",
+    "expected_driver": "device_name = iPad POS",
+    "expected_check": null,
+    "expected_main_driver": null
+  },
+  {
+    "incident_id": "S31-10",
+    "type": "missing_store_feed",
+    "kind": "data",
+    "days": [
+      "2025-01-18"
+    ],
+    "target": "Store 12",
+    "expected_driver": null,
+    "expected_check": "missing_stores",
+    "expected_main_driver": null
+  },
+  {
+    "incident_id": "S31-11",
+    "type": "category_stockout",
+    "kind": "business",
+    "days": [
+      "2025-02-13"
+    ],
+    "target": "Footwear",
+    "expected_driver": "category = Footwear",
+    "expected_check": null,
+    "expected_main_driver": null
+  },
+  {
+    "incident_id": "S31-12",
+    "type": "price_error",
+    "kind": "data",
+    "days": [
+      "2025-03-09"
+    ],
+    "target": "Wool Scarf",
+    "expected_driver": null,
+    "expected_check": "price_outliers",
+    "expected_main_driver": null
+  },
+  {
+    "incident_id": "S31-13",
+    "type": "region_drop",
+    "kind": "business",
+    "days": [
+      "2025-04-06"
+    ],
+    "target": "South",
+    "expected_driver": "region = South",
+    "expected_check": null,
+    "expected_main_driver": null
+  },
+  {
+    "incident_id": "S31-14",
+    "type": "category_stockout",
+    "kind": "business",
+    "days": [
+      "2025-04-27",
+      "2025-04-28",
+      "2025-04-29"
+    ],
+    "target": "Accessories",
+    "expected_driver": "category = Accessories",
+    "expected_check": null,
+    "expected_main_driver": null
+  },
+  {
+    "incident_id": "S31-15",
+    "type": "payment_outage",
+    "kind": "business",
+    "days": [
+      "2025-05-24",
+      "2025-05-25"
+    ],
+    "target": "Cash",
+    "expected_driver": "payment_method = Cash",
+    "expected_check": null,
+    "expected_main_driver": null
+  },
+  {
+    "incident_id": "S31-16",
+    "type": "duplicate_feed",
+    "kind": "data",
+    "days": [
+      "2025-07-07"
+    ],
+    "target": "20 percent of transactions",
+    "expected_driver": null,
+    "expected_check": "duplicates",
+    "expected_main_driver": null
+  },
+  {
+    "incident_id": "S31-17",
+    "type": "customer_id_dropped",
+    "kind": "data",
+    "days": [
+      "2025-09-12"
+    ],
+    "target": "customer_id",
+    "expected_driver": null,
+    "expected_check": "null_values",
+    "expected_main_driver": null
+  },
+  {
+    "incident_id": "S31-18",
+    "type": "region_drop",
+    "kind": "business",
+    "days": [
+      "2025-10-07"
+    ],
+    "target": "Northeast",
+    "expected_driver": "region = Northeast",
+    "expected_check": null,
+    "expected_main_driver": null
+  },
+  {
+    "incident_id": "S31-19",
+    "type": "discount_misconfig",
+    "kind": "business",
+    "days": [
+      "2025-10-29"
+    ],
+    "target": "all payments",
+    "expected_driver": null,
+    "expected_check": null,
+    "expected_main_driver": "revenue_per_order"
+  },
+  {
+    "incident_id": "S31-20",
+    "type": "price_error",
+    "kind": "data",
+    "days": [
+      "2025-12-13"
+    ],
+    "target": "Wool Scarf",
+    "expected_driver": null,
+    "expected_check": "price_outliers",
+    "expected_main_driver": null
+  }
+]

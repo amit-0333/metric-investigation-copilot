@@ -34,11 +34,20 @@ def extract_numbers(text):
 
 
 def add_number(allowed, value):
-    ## a number can be written as it is, without sign, or as a percent
-    allowed.add(value)
-    allowed.add(abs(value))
-    allowed.add(value * 100)
-    allowed.add(abs(value * 100))
+    ## the number as it is (a small rounding difference is fine)
+    for v in [value, abs(value)]:
+        allowed.add((v, max(0.06, 0.005 * abs(v))))
+    ## a fraction can be written as a percent (rounding to a whole percent is fine)
+    if abs(value) <= 5:
+        for p in [value * 100, abs(value * 100)]:
+            allowed.add((p, 0.5))
+
+
+def is_allowed(number, allowed):
+    for value, limit in allowed:
+        if abs(number - value) <= limit:
+            return True
+    return False
 
 
 def walk(item, allowed):
@@ -70,13 +79,6 @@ def collect_allowed(findings):
     return allowed
 
 
-def is_allowed(number, allowed):
-    ## a small rounding difference is fine
-    for value in allowed:
-        limit = max(0.06, 0.015 * abs(value))
-        if abs(number - value) <= limit:
-            return True
-    return False
 
 
 def check_memo(memo, findings):

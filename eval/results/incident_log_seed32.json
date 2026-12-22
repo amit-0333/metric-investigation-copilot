@@ -1,0 +1,249 @@
+[
+  {
+    "incident_id": "S32-01",
+    "type": "duplicate_feed",
+    "kind": "data",
+    "days": [
+      "2024-03-10"
+    ],
+    "target": "20 percent of transactions",
+    "expected_driver": null,
+    "expected_check": "duplicates",
+    "expected_main_driver": null
+  },
+  {
+    "incident_id": "S32-02",
+    "type": "customer_id_dropped",
+    "kind": "data",
+    "days": [
+      "2024-04-06"
+    ],
+    "target": "customer_id",
+    "expected_driver": null,
+    "expected_check": "null_values",
+    "expected_main_driver": null
+  },
+  {
+    "incident_id": "S32-03",
+    "type": "category_stockout",
+    "kind": "business",
+    "days": [
+      "2024-04-27"
+    ],
+    "target": "Footwear",
+    "expected_driver": "category = Footwear",
+    "expected_check": null,
+    "expected_main_driver": null
+  },
+  {
+    "incident_id": "S32-04",
+    "type": "missing_store_feed",
+    "kind": "data",
+    "days": [
+      "2024-05-23"
+    ],
+    "target": "Store 06",
+    "expected_driver": null,
+    "expected_check": "missing_stores",
+    "expected_main_driver": null
+  },
+  {
+    "incident_id": "S32-05",
+    "type": "price_error",
+    "kind": "data",
+    "days": [
+      "2024-07-08"
+    ],
+    "target": "Leather Wallet",
+    "expected_driver": null,
+    "expected_check": "price_outliers",
+    "expected_main_driver": null
+  },
+  {
+    "incident_id": "S32-06",
+    "type": "device_outage",
+    "kind": "business",
+    "days": [
+      "2024-09-01",
+      "2024-09-02"
+    ],
+    "target": "iPad POS",
+    "expected_driver": "device_name = iPad POS",
+    "expected_check": null,
+    "expected_main_driver": null
+  },
+  {
+    "incident_id": "S32-07",
+    "type": "payment_outage",
+    "kind": "business",
+    "days": [
+      "2024-09-24",
+      "2024-09-25"
+    ],
+    "target": "Cash",
+    "expected_driver": "payment_method = Cash",
+    "expected_check": null,
+    "expected_main_driver": null
+  },
+  {
+    "incident_id": "S32-08",
+    "type": "discount_misconfig",
+    "kind": "business",
+    "days": [
+      "2024-10-19",
+      "2024-10-20",
+      "2024-10-21"
+    ],
+    "target": "all payments",
+    "expected_driver": null,
+    "expected_check": null,
+    "expected_main_driver": "revenue_per_order"
+  },
+  {
+    "incident_id": "S32-09",
+    "type": "price_error",
+    "kind": "data",
+    "days": [
+      "2024-11-22"
+    ],
+    "target": "Canvas Tote Bag",
+    "expected_driver": null,
+    "expected_check": "price_outliers",
+    "expected_main_driver": null
+  },
+  {
+    "incident_id": "S32-10",
+    "type": "payment_outage",
+    "kind": "business",
+    "days": [
+      "2025-01-07",
+      "2025-01-08"
+    ],
+    "target": "Cash",
+    "expected_driver": "payment_method = Cash",
+    "expected_check": null,
+    "expected_main_driver": null
+  },
+  {
+    "incident_id": "S32-11",
+    "type": "payment_label_change",
+    "kind": "data",
+    "days": [
+      "2025-02-06"
+    ],
+    "target": "Other renamed to Wallet",
+    "expected_driver": null,
+    "expected_check": "new_values",
+    "expected_main_driver": null
+  },
+  {
+    "incident_id": "S32-12",
+    "type": "region_drop",
+    "kind": "business",
+    "days": [
+      "2025-03-05"
+    ],
+    "target": "South",
+    "expected_driver": "region = South",
+    "expected_check": null,
+    "expected_main_driver": null
+  },
+  {
+    "incident_id": "S32-13",
+    "type": "duplicate_feed",
+    "kind": "data",
+    "days": [
+      "2025-04-15"
+    ],
+    "target": "20 percent of transactions",
+    "expected_driver": null,
+    "expected_check": "duplicates",
+    "expected_main_driver": null
+  },
+  {
+    "incident_id": "S32-14",
+    "type": "customer_id_dropped",
+    "kind": "data",
+    "days": [
+      "2025-05-31"
+    ],
+    "target": "customer_id",
+    "expected_driver": null,
+    "expected_check": "null_values",
+    "expected_main_driver": null
+  },
+  {
+    "incident_id": "S32-15",
+    "type": "region_drop",
+    "kind": "business",
+    "days": [
+      "2025-06-23"
+    ],
+    "target": "South",
+    "expected_driver": "region = South",
+    "expected_check": null,
+    "expected_main_driver": null
+  },
+  {
+    "incident_id": "S32-16",
+    "type": "device_outage",
+    "kind": "business",
+    "days": [
+      "2025-07-18",
+      "2025-07-19"
+    ],
+    "target": "iPad POS",
+    "expected_driver": "device_name = iPad POS",
+    "expected_check": null,
+    "expected_main_driver": null
+  },
+  {
+    "incident_id": "S32-17",
+    "type": "payment_label_change",
+    "kind": "data",
+    "days": [
+      "2025-09-07"
+    ],
+    "target": "Other renamed to Wallet",
+    "expected_driver": null,
+    "expected_check": "new_values",
+    "expected_main_driver": null
+  },
+  {
+    "incident_id": "S32-18",
+    "type": "missing_store_feed",
+    "kind": "data",
+    "days": [
+      "2025-10-04"
+    ],
+    "target": "Store 08",
+    "expected_driver": null,
+    "expected_check": "missing_stores",
+    "expected_main_driver": null
+  },
+  {
+    "incident_id": "S32-19",
+    "type": "discount_misconfig",
+    "kind": "business",
+    "days": [
+      "2025-10-25"
+    ],
+    "target": "all payments",
+    "expected_driver": null,
+    "expected_check": null,
+    "expected_main_driver": "revenue_per_order"
+  },
+  {
+    "incident_id": "S32-20",
+    "type": "category_stockout",
+    "kind": "business",
+    "days": [
+      "2025-11-23",
+      "2025-11-24"
+    ],
+    "target": "Beauty",
+    "expected_driver": "category = Beauty",
+    "expected_check": null,
+    "expected_main_driver": null
+  }
+]

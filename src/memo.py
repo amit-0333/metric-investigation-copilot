@@ -4,6 +4,7 @@ import time
 import requests
 import yaml
 from dotenv import load_dotenv
+from src.faithfulness import check_memo
 
 load_dotenv()
 
@@ -15,6 +16,8 @@ Rules:
 - Write dates exactly as they appear in the JSON (YYYY-MM-DD).
 - Do not mention how long the baseline window is.
 - Do not name any store, region, category, device or payment method that is not in the JSON.
+- Never add, subtract or divide numbers yourself. For the change in orders, use the fields in derived.
+- orders_effect and revenue_per_order_effect are dollar amounts of the revenue change. They are not a number of orders and not the revenue per order itself.
 - Do not use numbered lists. Use short paragraphs or lines that start with a dash.
 - If classification is data_issue, say the data should be fixed before anyone acts on the revenue number.
 - If classification is known_event, say the change is expected because of the event.
@@ -159,3 +162,24 @@ def generate_memo(findings, llm_settings):
         return text, "llm", ""
     except Exception as error:
         return template_memo(findings), "template", str(error)
+
+def generate_checked_memo(findings, llm_settings, max_tries=2):
+    ## write the memo with the LLM, check the numbers, retry once, then use the template memo
+    problems = []
+    rejected_texts = []
+    for attempt in range(1, max_tries + 1):
+        text, source, error = generate_memo(findings, llm_settings)
+
+        ## the API failed, so retrying will not help
+        if source != "llm":
+            problems.append("attempt " + str(attempt) + ": " + error)
+            break
+
+        check = check_memo(text, findings)
+        if check["passed"]:
+            return {"text": text, "source": "llm", "attempts": attempt, "problems": problems, "rejected_texts": rejected_texts}
+
+        problems.append("attempt " + str(attempt) + ": bad numbers " + str(check["bad_numbers"]) + ", missing drivers " + str(check["missing_drivers"]))
+        rejected_texts.append(text)
+
+    return {"text": template_memo(findings), "source": "template", "attempts": len(problems), "problems": problems, "rejected_texts": rejected_texts}

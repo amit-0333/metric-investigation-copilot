@@ -112,6 +112,17 @@ def build_findings(con, metric, target_day, settings, known_events):
         confidence = "medium"
 
     known_event = None
+    ## numbers that the memo needs, calculated here in code so the LLM never has to calculate
+    derived = None
+    if orders_split is not None:
+        orders_change = orders_split["orders_today"] - orders_split["orders_baseline"]
+        orders_change_pct = None
+        if orders_split["orders_baseline"] > 0:
+            orders_change_pct = orders_change / orders_split["orders_baseline"]
+        derived = {
+            "orders_change": round(orders_change, 2),
+            "orders_change_pct": to_number(orders_change_pct),
+        }
     if has_event:
         known_event = str(row["known_event"])
 
@@ -134,6 +145,7 @@ def build_findings(con, metric, target_day, settings, known_events):
         "segments": segments,
         "drivers": drivers,
         "confidence": confidence,
+        "derived": derived,
     }
 
 
