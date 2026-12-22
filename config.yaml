@@ -64,3 +64,50 @@ known_events:
   - {name: "Christmas shopping peak", start: "2025-12-15", end: "2025-12-23"}
   - {name: "New Year week", start: "2024-12-27", end: "2025-01-04"}
   - {name: "New Year week", start: "2025-12-27", end: "2025-12-31"}
+
+
+known_events_idn:
+  - {name: "Chinese New Year", start: "2023-01-21", end: "2023-01-24"}
+  - {name: "Isra Miraj", start: "2023-02-18", end: "2023-02-18"}
+  - {name: "Nyepi", start: "2023-03-22", end: "2023-03-23"}
+  - {name: "Good Friday", start: "2023-04-07", end: "2023-04-07"}
+  - {name: "Eid al-Fitr", start: "2023-04-19", end: "2023-04-25"}
+  - {name: "Labour Day", start: "2023-05-01", end: "2023-05-01"}
+  - {name: "Ascension", start: "2023-05-18", end: "2023-05-18"}
+  - {name: "Pancasila", start: "2023-06-01", end: "2023-06-01"}
+  - {name: "Waisak", start: "2023-06-02", end: "2023-06-04"}
+  - {name: "Eid al-Adha", start: "2023-06-28", end: "2023-06-29"}
+  - {name: "Islamic New Year", start: "2023-07-19", end: "2023-07-19"}
+  - {name: "Independence Day", start: "2023-08-17", end: "2023-08-17"}
+  - {name: "Maulid", start: "2023-09-28", end: "2023-09-28"}
+  - {name: "Christmas", start: "2023-12-25", end: "2023-12-26"}
+  - {name: "New Year", start: "2023-12-31", end: "2024-01-01"}
+  - {name: "Isra Miraj", start: "2024-02-08", end: "2024-02-08"}
+  - {name: "Chinese New Year", start: "2024-02-09", end: "2024-02-10"}
+  - {name: "Nyepi", start: "2024-03-11", end: "2024-03-12"}
+  - {name: "Good Friday", start: "2024-03-29", end: "2024-03-29"}
+  - {name: "Eid al-Fitr", start: "2024-04-08", end: "2024-04-15"}
+  - {name: "Labour Day", start: "2024-05-01", end: "2024-05-01"}
+  - {name: "Ascension", start: "2024-05-09", end: "2024-05-10"}
+  - {name: "Waisak", start: "2024-05-23", end: "2024-05-24"}
+  - {name: "Pancasila", start: "2024-06-01", end: "2024-06-01"}
+  - {name: "Eid al-Adha", start: "2024-06-17", end: "2024-06-18"}
+  - {name: "Islamic New Year", start: "2024-07-07", end: "2024-07-07"}
+  - {name: "Independence Day", start: "2024-08-17", end: "2024-08-17"}
+  - {name: "Maulid", start: "2024-09-16", end: "2024-09-16"}
+  - {name: "Christmas", start: "2024-12-25", end: "2024-12-26"}
+  - {name: "New Year", start: "2024-12-31", end: "2025-01-01"}
+  - {name: "Isra Miraj and Chinese New Year", start: "2025-01-27", end: "2025-01-29"}
+  - {name: "Nyepi", start: "2025-03-29", end: "2025-03-29"}
+  - {name: "Eid al-Fitr", start: "2025-03-28", end: "2025-04-07"}
+  - {name: "Good Friday", start: "2025-04-18", end: "2025-04-18"}
+  - {name: "Labour Day", start: "2025-05-01", end: "2025-05-01"}
+  - {name: "Waisak", start: "2025-05-12", end: "2025-05-13"}
+  - {name: "Ascension", start: "2025-05-29", end: "2025-05-30"}
+  - {name: "Pancasila", start: "2025-06-01", end: "2025-06-01"}
+  - {name: "Eid al-Adha", start: "2025-06-06", end: "2025-06-09"}
+  - {name: "Islamic New Year", start: "2025-06-27", end: "2025-06-27"}
+  - {name: "Independence Day", start: "2025-08-17", end: "2025-08-17"}
+  - {name: "Maulid", start: "2025-09-05", end: "2025-09-05"}
+  - {name: "Christmas", start: "2025-12-25", end: "2025-12-26"}
+  - {name: "New Year", start: "2025-12-31", end: "2025-12-31"}
