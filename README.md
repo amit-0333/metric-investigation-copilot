@@ -165,3 +165,5 @@ config.yaml       thresholds and the known-events calendars
 ## Tech
 
 Python 3.13, DuckDB, pandas, Streamlit, PyYAML, requests, pytest. LLM through the Groq API.
+
+The full story of what went wrong and how I fixed it is in [CASE_STUDY.md](CASE_STUDY.md).
